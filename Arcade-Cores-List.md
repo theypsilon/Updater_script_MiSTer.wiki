@@ -62,8 +62,9 @@
 * [Xevious](https://github.com/MiSTer-devel/Arcade-Xevious_MiSTer)
 * [Zaxxon](https://github.com/MiSTer-devel/Arcade-Zaxxon_MiSTer)
 * [Zig Zag](https://github.com/MiSTer-devel/Arcade-ZigZag_MiSTer)
-
-
+* [1942](https://github.com/jotego/jtbin/tree/master/mister/1942)
+* [1943](https://github.com/jotego/jtbin/tree/master/mister/1943)
+* [Bionic Commando](https://github.com/jotego/jtbin/tree/master/mister/biocom)
 
 [MRA format description](https://github.com/MiSTer-devel/Main_MiSTer/wiki/Arcade-Roms#mra-format)
 
